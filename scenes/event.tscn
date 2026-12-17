@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://ckkeci4u787bp"]
+
+[ext_resource type="Script" uid="uid://bmqrphbkivs33" path="res://scripts/event.gd" id="1_y83ao"]
+
+[node name="event" type="VBoxContainer" unique_id=1517280505]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 306.0
+grow_horizontal = 2
+size_flags_horizontal = 19
+size_flags_vertical = 0
+script = ExtResource("1_y83ao")
+
+[node name="spacer" type="Control" parent="." unique_id=693677751]
+layout_mode = 2
+size_flags_vertical = 19
+
+[node name="nodes" type="HBoxContainer" parent="." unique_id=540638193]
+layout_mode = 2
+
+[node name="panel" type="PanelContainer" parent="." unique_id=88327006]
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 0
+
+[node name="bg" type="ColorRect" parent="panel" unique_id=2107838340]
+layout_mode = 2
+color = Color(0.15747549, 0.43193284, 0.57366073, 1)
+
+[node name="content" type="RichTextLabel" parent="panel" unique_id=717116069]
+layout_mode = 2
+text = "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?"
+fit_content = true

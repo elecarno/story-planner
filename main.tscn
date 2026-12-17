@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://y35tmn1wo6go"]
+
+[ext_resource type="Script" uid="uid://dtxocp70msg63" path="res://scripts/plot_tree.gd" id="2_0xm2m"]
+
+[node name="main" type="Node" unique_id=1639233269]
+
+[node name="canvas" type="CanvasLayer" parent="." unique_id=1322935370]
+
+[node name="ui" type="Control" parent="canvas" unique_id=159732568]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="plot_tree" type="Control" parent="canvas/ui" unique_id=812363037]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_0xm2m")
+
+[node name="vbox" type="VBoxContainer" parent="canvas/ui/plot_tree" unique_id=1495568051]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="char_headers" type="HBoxContainer" parent="canvas/ui/plot_tree/vbox" unique_id=1122013240]
+layout_mode = 2
+size_flags_horizontal = 17
+
+[node name="scroll" type="ScrollContainer" parent="canvas/ui/plot_tree/vbox" unique_id=2105525805]
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 19
+
+[node name="char_tracks" type="HBoxContainer" parent="canvas/ui/plot_tree/vbox/scroll" unique_id=2076153934]
+layout_mode = 2
+size_flags_horizontal = 19
+size_flags_vertical = 19

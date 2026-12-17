@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cptyx3dc4lj8l"]
+
+[ext_resource type="Script" uid="uid://bueqfa4rg7kw7" path="res://scripts/char_track.gd" id="1_ehp75"]
+
+[node name="char_track" type="VBoxContainer" unique_id=1866105482]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 19
+size_flags_vertical = 19
+script = ExtResource("1_ehp75")

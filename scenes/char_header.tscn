@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://2go0pei65xuc"]
+
+[ext_resource type="Script" uid="uid://c7bt8he2nh1dt" path="res://scripts/char_header.gd" id="1_odg57"]
+
+[node name="char_header" type="PanelContainer" unique_id=1630249360]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 23.0
+grow_horizontal = 2
+size_flags_horizontal = 3
+script = ExtResource("1_odg57")
+
+[node name="bg" type="ColorRect" parent="." unique_id=1949752902]
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 17
+color = Color(0.27750355, 0.46327028, 0.58482146, 1)
+
+[node name="vbox" type="VBoxContainer" parent="." unique_id=327764805]
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 17
+
+[node name="lab_char_name" type="RichTextLabel" parent="vbox" unique_id=354283085]
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 19
+text = "CHARACTER NAME"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1

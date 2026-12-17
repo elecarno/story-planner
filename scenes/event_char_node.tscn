@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b0ak6708af88c"]
+
+[ext_resource type="Script" uid="uid://cxc84jneveqar" path="res://scripts/event_char_node.gd" id="1_k4lp3"]
+
+[node name="node" type="ColorRect" unique_id=1587041195]
+custom_minimum_size = Vector2(0, 10)
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 19
+size_flags_vertical = 19
+script = ExtResource("1_k4lp3")
